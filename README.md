@@ -1,6 +1,8 @@
 **linkRush**
 *Desenvolvedor:* IMr Code
 
+Versão 2.0
+
 O linkRush é uma ferramenta automatizada para coleta de links de tags a e img de uma página HTML, a ferramenta é simples de se usar e muito significativa para a coleta e analise de links
 
 **Instalação**
